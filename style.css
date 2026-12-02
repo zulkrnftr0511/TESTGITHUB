@@ -42,3 +42,5 @@ li {
   margin-top: 10px;
   border-radius: 5px;
 }
+
+.done { text-decoration: line-through; color: gray; }
